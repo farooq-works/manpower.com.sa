@@ -1,10 +1,10 @@
 {
   "slug": "about-us",
-  "title": "About us",
-  "description": "Pioneering job matches",
+  "title": "About usa",
+  "description": "Pioneering job",
   "status": "published",
   "hero": {
-    "heading": "Pioneering job matches",
+    "heading": "Pioneering job",
     "body": "People form the lifeblood of every organization. So, investing in your employees isn’t just good practice, but a strategic advantage that can steer your business to success.",
     "image": "/media/Office-Image2.png"
   },
@@ -39,5 +39,5 @@
       "image": ""
     }
   ],
-  "updatedAt": "2026-11-18T12:58:21.500Z"
+  "updatedAt": "2026-11-26T11:55:00.211Z"
 }
